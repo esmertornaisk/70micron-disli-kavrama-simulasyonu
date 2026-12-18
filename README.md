@@ -2,7 +2,7 @@
 
 # 70Micron Dişli Kavrama Simülasyonu
 
-ISO 53 temel kremayer profiline göre evolvent düz dişli çiftlerinin ölçülerini
+Standart temel kremayer profiline göre evolvent düz dişli çiftlerinin ölçülerini
 hesaplayan, kavramasını canlı gösteren ve dişlileri STEP (3B) ve DXF (2B) dosyası
 olarak kaydeden ücretsiz Windows masaüstü programı. Geliştiren: Başar Harbali.
 
